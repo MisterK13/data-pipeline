@@ -1,0 +1,107 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+/pipeline
+/mock-api
+/data-pipeline
+
+# Test binary
+*.test
+
+# Output files
+result.json
+result.csv
+*.out
+*.log
+coverage.out
+coverage.html
+
+# Dependency directories
+vendor/
+node_modules/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+/tmp/
+*.tmp
+temp/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Test data
+testdata/large.json
+testdata/large.csv
+testdata/generated_*.json
+testdata/generated_*.csv
+
+# Profiling
+*.prof
+*.cpu
+*.mem
+*.trace
+
+# Build artifacts
+*.a
+*.o
+*.so
+*.dylib
+
+# Debug files
+__debug_bin
+__debug_bin*
+*.dSYM/
+
+# Coverage
+*.coverprofile
+*.out
+
+# Go module cache
+go.sum.bak
+go.mod.bak
+
+# Docker
+*.pid
+.dockerignore
+Dockerfile.*
+
+# CI/CD
+.github/
+.gitlab/
+.azuredevops/
+
+# Local development
+local/
+dev/
+*.local
+
+# Binary for testing
+coverage.txt

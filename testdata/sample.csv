@@ -1,0 +1,8 @@
+id,user_id,event_type,value,timestamp
+user_001_click_1,user_001,click,1.5,2026-05-20T10:00:00Z
+user_001_click_2,user_001,click,2.5,2026-05-20T10:05:00Z
+user_002_purchase_1,user_002,purchase,99.99,2026-05-20T10:10:00Z
+user_003_view_1,user_003,view,0.0,2026-05-20T10:15:00Z
+user_001_purchase_1,user_001,purchase,49.99,2026-05-20T10:20:00Z
+invalid_user,,click,10.0,2026-05-20T10:25:00Z
+negative_value,user_004,click,-5.0,2026-05-20T10:30:00Z

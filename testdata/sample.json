@@ -1,0 +1,51 @@
+[
+    {
+        "id": "user_001_click_1",
+        "user_id": "user_001",
+        "event_type": "click",
+        "value": 1.5,
+        "timestamp": "2026-05-20T10:00:00Z"
+    },
+    {
+        "id": "user_001_click_2",
+        "user_id": "user_001",
+        "event_type": "click",
+        "value": 2.5,
+        "timestamp": "2026-05-20T10:05:00Z"
+    },
+    {
+        "id": "user_002_purchase_1",
+        "user_id": "user_002",
+        "event_type": "purchase",
+        "value": 99.99,
+        "timestamp": "2026-05-20T10:10:00Z"
+    },
+    {
+        "id": "user_003_view_1",
+        "user_id": "user_003",
+        "event_type": "view",
+        "value": 0.0,
+        "timestamp": "2026-05-20T10:15:00Z"
+    },
+    {
+        "id": "user_001_purchase_1",
+        "user_id": "user_001",
+        "event_type": "purchase",
+        "value": 49.99,
+        "timestamp": "2026-05-20T10:20:00Z"
+    },
+    {
+        "id": "invalid_user",
+        "user_id": "",
+        "event_type": "click",
+        "value": 10.0,
+        "timestamp": "2026-05-20T10:25:00Z"
+    },
+    {
+        "id": "negative_value",
+        "user_id": "user_004",
+        "event_type": "click",
+        "value": -5.0,
+        "timestamp": "2026-05-20T10:30:00Z"
+    }
+]

@@ -1,0 +1,3 @@
+{"id":"1","user_id":"user_001","event_type":"click","value":1.5,"timestamp":"2026-05-20T10:00:00Z"}
+{"id":"2","user_id":"user_002","event_type":"purchase","value":99.99,"timestamp":"2026-05-20T10:05:00Z"}
+{"id":"3","user_id":"user_003","event_type":"view","value":0.5,"timestamp":"2026-05-20T10:10:00Z"}
